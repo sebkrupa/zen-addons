@@ -1,0 +1,5 @@
+/* Transcript Context Menu: move "Copy transcript" to the top of the right-click menu.
+   Zen/Firefox names extension menu items <add-on id with @ as _>-menuitem-_<menu id>. */
+#contentAreaContextMenu > #transcript-menu_local-menuitem-_copy-transcript {
+  order: -1;
+}
